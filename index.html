@@ -3,236 +3,109 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>العز عبدالسلام السبئي | السيرة الذاتية</title>
+  <title>العز عبدالسلام السبئي | الرئيسية</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { obsidian: '#09090B', surface: '#111319' } } } };
-  </script>
-  <style>
-    html { scroll-behavior: smooth; }
-    body { font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif; }
-    html[dir="ltr"] body { font-family: 'Inter', 'IBM Plex Sans Arabic', sans-serif; }
-    .grad-text { background: linear-gradient(135deg, #6366f1, #06b6d4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-    .grad-bg { background: linear-gradient(135deg, #6366f1, #06b6d4); }
-    @media print { .no-print { display: none !important; } body { background: #fff !important; color: #0f172a !important; } }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { obsidian: '#09090B' } } } };</script>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
 </head>
-<body class="bg-slate-50 text-slate-900 dark:bg-obsidian dark:text-slate-100 min-h-screen antialiased">
+<body class="bg-slate-50 text-slate-900 dark:bg-obsidian dark:text-slate-100 min-h-screen flex flex-col">
 
   <header class="no-print sticky top-0 z-40 border-b border-slate-200 dark:border-white/10 bg-white/85 dark:bg-obsidian/85 backdrop-blur-lg">
-    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
-      <a href="#top" class="flex items-center gap-2 font-bold text-sm sm:text-base">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+      <a href="index.html" class="flex items-center gap-2 font-bold text-sm sm:text-base">
         <span class="w-9 h-9 rounded-xl grad-bg text-white flex items-center justify-center text-xs">ع س</span>
-        <span id="navName">العز عبدالسلام السبئي</span>
+        <span>العز عبدالسلام السبئي</span>
       </a>
-      <nav class="hidden md:flex items-center gap-4 text-sm text-slate-600 dark:text-slate-300">
-        <a href="#roles" class="hover:text-indigo-500">المناصب</a>
-        <a href="#projects" class="hover:text-indigo-500">المشاريع</a>
-        <a href="#skills" class="hover:text-indigo-500">المهارات</a>
-        <a href="#edu" class="hover:text-indigo-500">التعليم والشهادات</a>
-        <a href="#contact" class="hover:text-indigo-500">تواصل</a>
+      <nav class="hidden lg:flex items-center gap-1 text-sm">
+        <a href="index.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">الرئيسية</a>
+        <a href="experience.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">المناصب والخبرات</a>
+        <a href="projects.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">المشاريع</a>
+        <a href="skills.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">المهارات</a>
+        <a href="education.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">التعليم والشهادات</a>
+        <a href="contact.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">تواصل</a>
       </nav>
       <div class="flex items-center gap-2">
-        <button id="langBtn" class="px-2.5 h-9 rounded-lg border border-slate-200 dark:border-white/15 text-xs font-semibold">EN</button>
         <button id="themeBtn" class="px-2.5 h-9 rounded-lg border border-slate-200 dark:border-white/15 text-xs">☀/🌙</button>
-        <button onclick="window.print()" class="hidden sm:block px-3 h-9 rounded-lg grad-bg text-white text-xs font-semibold">PDF</button>
+        <button id="menuBtn" class="lg:hidden px-3 h-9 rounded-lg border border-slate-200 dark:border-white/15 text-xs">القائمة</button>
       </div>
+    </div>
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 dark:border-white/10 px-4 py-3 space-y-1 text-sm bg-white dark:bg-obsidian">
+      <a href="index.html" class="nav-link block px-3 py-2 rounded-lg">الرئيسية</a>
+      <a href="experience.html" class="nav-link block px-3 py-2 rounded-lg">المناصب والخبرات</a>
+      <a href="projects.html" class="nav-link block px-3 py-2 rounded-lg">المشاريع</a>
+      <a href="skills.html" class="nav-link block px-3 py-2 rounded-lg">المهارات</a>
+      <a href="education.html" class="nav-link block px-3 py-2 rounded-lg">التعليم والشهادات</a>
+      <a href="contact.html" class="nav-link block px-3 py-2 rounded-lg">تواصل</a>
     </div>
   </header>
 
-  <main id="top" class="max-w-5xl mx-auto px-4 py-10 space-y-16">
-    <!-- Hero -->
-    <section class="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
-      <div class="md:col-span-8 rounded-3xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-6 sm:p-10 flex flex-col justify-between">
+  <main class="max-w-6xl mx-auto px-4 py-10 space-y-10 flex-1 w-full">
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+      <div class="lg:col-span-8 card p-6 sm:p-10 flex flex-col justify-between">
         <div>
-          <span id="badgeTxt" class="inline-block px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-600 dark:text-emerald-300 border border-emerald-500/30 mb-5">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-600 dark:text-emerald-300 border border-emerald-500/30 mb-5">
             رئيس منتدى السلام والسلم الدولي · مدرب تنمية بشرية ومستدامة
           </span>
-          <h1 id="heroName" class="text-3xl sm:text-4xl font-bold mb-3">العز عبدالسلام سلطان علي السبئي</h1>
-          <p id="heroTitle" class="text-lg sm:text-xl font-semibold grad-text mb-4">
+          <h1 class="text-3xl sm:text-5xl font-bold leading-tight mb-3">العز عبدالسلام سلطان علي السبئي</h1>
+          <p class="text-lg sm:text-xl font-semibold grad-text mb-4">
             رئيس منتدى السلام والسلم الدولي · مدرب في التنمية البشرية والمستدامة · مختص أمن سيبراني
           </p>
-          <p id="heroBio" class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
-            رئيس منتدى السلام والسلم الدولي ومدرب في التنمية البشرية والمستدامة، حاصل على 120 شهادة شكر وتقدير وحضور في دورات في مختلف المجالات. رائد أعمال تقني ومختص في الأمن السيبراني، مؤسس ورئيس مجلس إدارة المنتدى الدولي للسلام والأمن (IPSF) وشركة سبأ للتكنولوجيا والابتكار، وعميد أكاديمية العرب الحديثة.
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-8">
+            قائد مبادرات دولية ورائد أعمال تقني حاصل على 120 شهادة شكر وتقدير وحضور في دورات في مختلف المجالات. مؤسس ورئيس مجلس إدارة المنتدى الدولي للسلام والأمن (IPSF) وشركة سبأ للتكنولوجيا والابتكار، وعميد أكاديمية العرب الحديثة. يجمع بين القيادة المؤسسية، التدريب وبناء القدرات، والأمن السيبراني وتطوير الويب.
           </p>
         </div>
         <div class="flex flex-wrap gap-3">
-          <a href="https://wa.me/967777747298" target="_blank" class="px-5 py-2.5 rounded-xl grad-bg text-white text-sm font-semibold">واتساب مباشر</a>
-          <a href="mailto:ipsf.cga@gmail.com" class="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-white/15 text-sm font-semibold">البريد الإلكتروني</a>
-          <a href="https://www.ipsf.org.com" target="_blank" class="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-white/15 text-sm font-semibold">ipsf.org.com</a>
+          <a href="projects.html" class="px-5 py-2.5 rounded-xl grad-bg text-white text-sm font-semibold">استعراض المشاريع</a>
+          <a href="experience.html" class="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-white/15 text-sm font-semibold">المناصب والخبرات</a>
+          <a href="contact.html" class="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-white/15 text-sm font-semibold">تواصل معي</a>
         </div>
       </div>
 
-      <div class="md:col-span-4 flex flex-col gap-4">
-        <div class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-6 flex flex-col items-center justify-center text-center flex-1">
-          <div class="w-36 h-44 rounded-2xl grad-bg p-[2px] overflow-hidden mb-3 shadow-lg">
+      <div class="lg:col-span-4 flex flex-col gap-4">
+        <div class="card p-6 flex flex-col items-center justify-center text-center flex-1">
+          <div class="w-40 h-48 rounded-2xl grad-bg p-[2px] overflow-hidden mb-3 shadow-xl">
             <img src="profile.jpg" alt="العز عبدالسلام السبئي" class="w-full h-full object-cover object-top rounded-[14px]" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-            <div style="display:none" class="w-full h-full rounded-[14px] bg-slate-900 text-indigo-300 items-center justify-center font-bold text-2xl">ع س</div>
+            <div style="display:none" class="w-full h-full rounded-[14px] bg-slate-900 text-indigo-300 items-center justify-center font-bold text-3xl">ع س</div>
           </div>
-          <p id="locTxt" class="text-sm font-medium">مأرب، اليمن</p>
+          <p class="text-sm font-semibold">مأرب، اليمن</p>
           <p class="text-xs text-slate-500 mt-1" dir="ltr">ipsf.cga@gmail.com</p>
         </div>
         <div class="grid grid-cols-3 gap-2.5 text-center">
-          <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-3">
-            <div class="text-xl font-bold grad-text">6</div>
-            <div class="text-[11px] text-slate-500">مناصب قيادية</div>
-          </div>
-          <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-3">
-            <div class="text-xl font-bold grad-text">9+</div>
-            <div class="text-[11px] text-slate-500">مشاريع</div>
-          </div>
-          <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-3">
-            <div class="text-xl font-bold grad-text">120</div>
-            <div class="text-[11px] text-slate-500">شهادة وتقدير</div>
-          </div>
+          <div class="card p-3"><div class="text-xl font-bold grad-text">6</div><div class="text-[11px] text-slate-500">مناصب قيادية</div></div>
+          <div class="card p-3"><div class="text-xl font-bold grad-text">9+</div><div class="text-[11px] text-slate-500">مشاريع</div></div>
+          <div class="card p-3"><div class="text-xl font-bold grad-text">120</div><div class="text-[11px] text-slate-500">شهادة وتقدير</div></div>
         </div>
       </div>
     </section>
 
-    <!-- Roles -->
-    <section id="roles" class="space-y-5">
-      <h2 class="text-2xl font-bold">المناصب والخبرات القيادية</h2>
-      <div id="rolesList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="space-y-5">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <h2 class="text-2xl font-bold">المشاريع والمبادرات والأبحاث</h2>
-        <div class="no-print flex flex-wrap gap-2" id="projTabs"></div>
-      </div>
-      <div id="projGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="space-y-5">
-      <h2 class="text-2xl font-bold">المهارات والتقنيات</h2>
-      <div id="skillsGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3"></div>
-    </section>
-
-    <!-- Education & Certs -->
-    <section id="edu" class="grid grid-cols-1 md:grid-cols-2 gap-6">
-      <div class="space-y-4">
-        <h2 class="text-2xl font-bold">التعليم</h2>
-        <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-5">
-          <h3 class="font-bold">بكالوريوس في الأمن السيبراني</h3>
-          <p class="text-sm text-slate-500 mt-1">جامعة إقليم سبأ · أغسطس 2026 — حتى الآن</p>
-        </div>
-        <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-5">
-          <h3 class="font-bold">التقييم العلمي ومراجعة المناهج التدريبية</h3>
-          <p class="text-sm text-slate-500 mt-1">أكاديمية العرب الحديثة · إشراف أكاديمي مستمر</p>
-        </div>
-      </div>
-      <div class="space-y-4">
-        <h2 class="text-2xl font-bold">الشهادات والاعتمادات الفخرية</h2>
-        <div id="certsList" class="space-y-3"></div>
-      </div>
-    </section>
-
-    <!-- Literature -->
-    <section class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-6 space-y-4">
-      <h2 class="text-xl font-bold">المؤلفات الروائية والكتابات الشعرية</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-sm">
-        <div class="p-4 rounded-xl bg-slate-100 dark:bg-obsidian"><span class="text-xs text-indigo-400">رواية</span><div class="font-bold mt-1">1500 يوم تحت القصف</div></div>
-        <div class="p-4 rounded-xl bg-slate-100 dark:bg-obsidian"><span class="text-xs text-indigo-400">عمل أدبي</span><div class="font-bold mt-1">ماهي اليمن / في رحاب اليمن</div></div>
-        <div class="p-4 rounded-xl bg-slate-100 dark:bg-obsidian"><span class="text-xs text-indigo-400">مؤلف فكري</span><div class="font-bold mt-1">تراهات العصر الحالي</div></div>
-        <div class="p-4 rounded-xl bg-slate-100 dark:bg-obsidian"><span class="text-xs text-indigo-400">شعر فصيح</span><div class="font-bold mt-1">الكامل · الوافر · البسيط · المتقارب</div></div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-      <div>
-        <h2 class="text-2xl font-bold mb-2">تواصل معي</h2>
-        <p class="text-sm text-slate-600 dark:text-slate-300">متاح للتعاون في المبادرات الدولية، المشاريع التقنية، والبرامج التدريبية.</p>
-      </div>
-      <div class="flex flex-wrap gap-3 text-sm">
-        <a href="mailto:ipsf.cga@gmail.com" class="px-4 py-2.5 rounded-xl border border-slate-300 dark:border-white/15 font-medium" dir="ltr">ipsf.cga@gmail.com</a>
-        <a href="https://wa.me/967777747298" target="_blank" class="px-4 py-2.5 rounded-xl grad-bg text-white font-semibold" dir="ltr">+967 777747298</a>
-      </div>
+    <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <a href="experience.html" class="card p-5 block hover:-translate-y-1">
+        <div class="text-xs text-indigo-500 font-semibold mb-1">01</div>
+        <h2 class="font-bold text-base mb-1">المناصب والخبرات</h2>
+        <p class="text-xs text-slate-500">تفاصيل 6 مناصب قيادية ومؤسسية دولية.</p>
+      </a>
+      <a href="projects.html" class="card p-5 block hover:-translate-y-1">
+        <div class="text-xs text-indigo-500 font-semibold mb-1">02</div>
+        <h2 class="font-bold text-base mb-1">المشاريع والمبادرات</h2>
+        <p class="text-xs text-slate-500">منصات ويب، مبادرات توعوية، وأبحاث.</p>
+      </a>
+      <a href="skills.html" class="card p-5 block hover:-translate-y-1">
+        <div class="text-xs text-indigo-500 font-semibold mb-1">03</div>
+        <h2 class="font-bold text-base mb-1">المهارات والتقنيات</h2>
+        <p class="text-xs text-slate-500">تطوير الويب، الأمن السيبراني، والتدريب.</p>
+      </a>
+      <a href="education.html" class="card p-5 block hover:-translate-y-1">
+        <div class="text-xs text-indigo-500 font-semibold mb-1">04</div>
+        <h2 class="font-bold text-base mb-1">التعليم والشهادات</h2>
+        <p class="text-xs text-slate-500">120 شهادة، الدكتوراه الفخرية، والمؤلفات.</p>
+      </a>
     </section>
   </main>
 
   <footer class="no-print border-t border-slate-200 dark:border-white/10 py-6 text-center text-xs text-slate-500">
     © 2026 العز عبدالسلام السبئي · مأرب، اليمن
   </footer>
-
-  <script>
-    const roles = [
-      { t: 'رئيس المنتدى ومدرب في التنمية البشرية والمستدامة', o: 'منتدى السلام والسلم الدولي', d: 'قيادة مبادرات السلام، تقديم دورات التنمية البشرية والمستدامة، حاصل على 120 شهادة شكر وتقدير وحضور.' },
-      { t: 'المؤسس ورئيس مجلس الإدارة', o: 'المنتدى الدولي للسلام والأمن (IPSF) · يوليو 2025', d: 'إدارة الحوكمة واللجان الدولية، إطلاق حملة سفراء البيئة، وتطوير نظام التحقق من الشهادات.' },
-      { t: 'المؤسس ورئيس مجلس الإدارة', o: 'شركة سبأ للتكنولوجيا والابتكار', d: 'قيادة خارطة طريق منظومة سبأ التقنية (Saba Meet, Saba Mail, Saba Drive, Saba AI).' },
-      { t: 'العميد ورئيس مجلس الإدارة', o: 'أكاديمية العرب الحديثة', d: 'إدارة التقييم العلمي ومراجعة المناهج والبرامج والدبلومات التدريبية المعتمدة.' },
-      { t: 'رئيس المركز', o: 'المركز الدولي للدراسات الدينية الإسلامية', d: 'الإشراف على الأبحاث والدراسات المتخصصة والمبادرات المعرفية.' },
-      { t: 'نائب رئيس الهيئة التأسيسية العليا', o: 'شبكة السلام والمعرفة العالمية', d: 'التأسيس الاستراتيجي وبناء الشراكات المعرفية ومبادرات السلام العالمية.' }
-    ];
-    const projects = [
-      { cat: 'web', t: 'ملوك سبأ (Mulook Saba)', d: 'تطبيق ويب عربي للتواصل الاجتماعي والمراسلة وغرف صوتية بـ React وTypeScript وFirebase.' },
-      { cat: 'web', t: 'نظام التحقق من شهادات IPSF', d: 'منصة آمنة على GitHub Pages باستخدام Supabase وتوليد شهادات PDF ديناميكية.' },
-      { cat: 'web', t: 'منصة WN Live الإخبارية', d: 'تطبيق ويب لتجميع المحتوى الإعلامي مع فصل الناشرين الموثوقين عن القراء.' },
-      { cat: 'web', t: 'معالم وأعلام إسلامية', d: 'بوابة تعليمية بـ HTML/JS وSupabase لتوثيق المعالم والتاريخ الإسلامي.' },
-      { cat: 'web', t: 'سوبر بيديا (SuperPedia)', d: 'نموذج أولي لموسوعة عربية شاملة على الإنترنت.' },
-      { cat: 'web', t: 'منظومة شركة سبأ', d: 'خارطة طريق لأدوات مؤسسية: Meet, Mail, Drive, AI.' },
-      { cat: 'init', t: 'حملة سفراء البيئة', d: 'مبادرة دولية للعمل المناخي واعتماد المتطوعين ضمن IPSF.' },
-      { cat: 'init', t: 'التوعية السيبرانية (راديو 84)', d: 'سلسلة من 30 حلقة ومحاضرات مباشرة عبر منصة مجتمع.' },
-      { cat: 'res', t: 'أوراق بحثية في السلام والأمن', d: 'منها: «السلام: وهم أم حقيقة؟» و«تطبيقات التواصل وأمنها».' }
-    ];
-    const skills = [
-      'React & TypeScript', 'HTML5 / CSS3 / Tailwind CSS', 'Node.js / JavaScript',
-      'Firebase & Supabase', 'GitHub Pages / Netlify / Termux', 'أمن الشبكات وحماية البيانات',
-      'معمارية التحقق من الهوية', 'الدفاع الرقمي والتوعية بالتهديدات', 'التصميم والهوية البصرية (Canva / PixelLab)',
-      'الحوكمة المؤسسية وإدارة الفرق', 'التدريب في التنمية البشرية والمستدامة', 'الخطابة والتقديم الإذاعي'
-    ];
-    const certs = [
-      { t: '120 شهادة شكر وتقدير وحضور في دورات في مختلف المجالات', o: 'جهات ومؤسسات تدريبية وأكاديمية متعددة', y: '120+' },
-      { t: 'الدكتوراه الفخرية في السلام وحقوق الإنسان', o: 'الجامعة الذكية الدولية (بريطانيا)', y: '2026' },
-      { t: 'شهادة الدكتوراه الفخرية', o: 'الاتحاد العالمي للفنون والآداب والتعليم والسلام والثقافة', y: '2026' },
-      { t: 'الدبلوم الدولي المتقدم في أساسيات الأمن السيبراني ومدرّب سلامة رقمية', o: 'مؤلف ومدرّب رئيسي', y: 'معتمد' }
-    ];
-
-    document.getElementById('rolesList').innerHTML = roles.map(r => `
-      <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-5">
-        <h3 class="font-bold text-base">${r.t}</h3>
-        <p class="text-xs text-indigo-500 font-medium mt-1">${r.o}</p>
-        <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">${r.d}</p>
-      </div>`).join('');
-
-    document.getElementById('skillsGrid').innerHTML = skills.map(s => `
-      <div class="rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface px-4 py-3 text-sm font-medium">✓ ${s}</div>`).join('');
-
-    document.getElementById('certsList').innerHTML = certs.map(c => `
-      <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-4 flex justify-between items-start gap-3">
-        <div><h3 class="font-bold text-sm">${c.t}</h3><p class="text-xs text-slate-500 mt-1">${c.o}</p></div>
-        <span class="text-xs font-mono px-2 py-1 rounded-lg bg-indigo-500/10 text-indigo-400 shrink-0">${c.y}</span>
-      </div>`).join('');
-
-    let activeCat = 'all';
-    const cats = [{ id: 'all', l: 'الكل' }, { id: 'web', l: 'منصات ويب' }, { id: 'init', l: 'مبادرات' }, { id: 'res', l: 'أبحاث' }];
-    function renderProj() {
-      document.getElementById('projTabs').innerHTML = cats.map(c =>
-        `<button onclick="activeCat='${c.id}';renderProj()" class="px-3 py-1 rounded-lg text-xs font-medium border ${activeCat === c.id ? 'grad-bg text-white border-transparent' : 'border-slate-300 dark:border-white/15'}">${c.l}</button>`
-      ).join('');
-      const list = activeCat === 'all' ? projects : projects.filter(p => p.cat === activeCat);
-      document.getElementById('projGrid').innerHTML = list.map(p => `
-        <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-surface p-5">
-          <h3 class="font-bold text-base mb-2">${p.t}</h3>
-          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${p.d}</p>
-        </div>`).join('');
-    }
-    renderProj();
-
-    document.getElementById('themeBtn').onclick = () => document.documentElement.classList.toggle('dark');
-    document.getElementById('langBtn').onclick = () => {
-      const html = document.documentElement;
-      const toEn = html.dir === 'rtl';
-      html.dir = toEn ? 'ltr' : 'rtl';
-      html.lang = toEn ? 'en' : 'ar';
-      document.getElementById('langBtn').textContent = toEn ? 'ع' : 'EN';
-      document.getElementById('heroName').textContent = toEn ? 'Al-Ezz Abdulsalam Sultan Ali Al-Sabaei' : 'العز عبدالسلام سلطان علي السبئي';
-      document.getElementById('navName').textContent = toEn ? 'Al-Ezz Al-Sabaei' : 'العز عبدالسلام السبئي';
-      document.getElementById('locTxt').textContent = toEn ? 'Marib, Yemen' : 'مأرب، اليمن';
-    };
-  </script>
 </body>
 </html>
