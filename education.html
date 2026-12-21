@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>التعليم والشهادات والمؤلفات | العز عبدالسلام السبئي</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { obsidian: '#09090B' } } } };</script>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-obsidian dark:text-slate-100 min-h-screen flex flex-col">
+
+  <header class="no-print sticky top-0 z-40 border-b border-slate-200 dark:border-white/10 bg-white/85 dark:bg-obsidian/85 backdrop-blur-lg">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+      <a href="index.html" class="flex items-center gap-2 font-bold text-sm sm:text-base">
+        <span class="w-9 h-9 rounded-xl grad-bg text-white flex items-center justify-center text-xs">ع س</span>
+        <span>العز عبدالسلام السبئي</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-1 text-sm">
+        <a href="index.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">الرئيسية</a>
+        <a href="experience.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">المناصب والخبرات</a>
+        <a href="projects.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">المشاريع</a>
+        <a href="skills.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">المهارات</a>
+        <a href="education.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">التعليم والشهادات</a>
+        <a href="contact.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">تواصل</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="themeBtn" class="px-2.5 h-9 rounded-lg border border-slate-200 dark:border-white/15 text-xs">☀/🌙</button>
+        <button id="menuBtn" class="lg:hidden px-3 h-9 rounded-lg border border-slate-200 dark:border-white/15 text-xs">القائمة</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 dark:border-white/10 px-4 py-3 space-y-1 text-sm bg-white dark:bg-obsidian">
+      <a href="index.html" class="nav-link block px-3 py-2 rounded-lg">الرئيسية</a>
+      <a href="experience.html" class="nav-link block px-3 py-2 rounded-lg">المناصب والخبرات</a>
+      <a href="projects.html" class="nav-link block px-3 py-2 rounded-lg">المشاريع</a>
+      <a href="skills.html" class="nav-link block px-3 py-2 rounded-lg">المهارات</a>
+      <a href="education.html" class="nav-link block px-3 py-2 rounded-lg">التعليم والشهادات</a>
+      <a href="contact.html" class="nav-link block px-3 py-2 rounded-lg">تواصل</a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-10 space-y-10 flex-1 w-full">
+    <div>
+      <span class="text-xs font-semibold text-indigo-500">المسار الأكاديمي والثقافي</span>
+      <h1 class="text-3xl font-bold mt-1">التعليم والشهادات والمؤلفات</h1>
+    </div>
+
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="space-y-4">
+        <h2 class="text-xl font-bold">التعليم</h2>
+        <div class="card p-5">
+          <h3 class="font-bold">بكالوريوس في الأمن السيبراني</h3>
+          <p class="text-sm text-indigo-500 mt-1">جامعة إقليم سبأ</p>
+          <p class="text-xs text-slate-500 mt-1">أغسطس 2026 — حتى الآن</p>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-bold">التقييم العلمي ومراجعة المناهج التدريبية</h3>
+          <p class="text-sm text-indigo-500 mt-1">أكاديمية العرب الحديثة</p>
+          <p class="text-xs text-slate-500 mt-1">إشراف أكاديمي مستمر</p>
+        </div>
+      </div>
+
+      <div class="space-y-4">
+        <h2 class="text-xl font-bold">الشهادات والاعتمادات</h2>
+        <div class="card p-5 flex justify-between gap-3">
+          <div>
+            <h3 class="font-bold text-sm">120 شهادة شكر وتقدير وحضور في دورات في مختلف المجالات</h3>
+            <p class="text-xs text-slate-500 mt-1">جهات ومؤسسات تدريبية وأكاديمية متعددة</p>
+          </div>
+          <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-indigo-500/10 text-indigo-400 h-fit">120+</span>
+        </div>
+        <div class="card p-5 flex justify-between gap-3">
+          <div>
+            <h3 class="font-bold text-sm">الدكتوراه الفخرية في السلام وحقوق الإنسان</h3>
+            <p class="text-xs text-slate-500 mt-1">الجامعة الذكية الدولية (بريطانيا)</p>
+          </div>
+          <span class="text-xs px-2.5 py-1 rounded-lg bg-indigo-500/10 text-indigo-400 h-fit">2026</span>
+        </div>
+        <div class="card p-5 flex justify-between gap-3">
+          <div>
+            <h3 class="font-bold text-sm">شهادة الدكتوراه الفخرية</h3>
+            <p class="text-xs text-slate-500 mt-1">الاتحاد العالمي للفنون والآداب والتعليم والسلام والثقافة</p>
+          </div>
+          <span class="text-xs px-2.5 py-1 rounded-lg bg-indigo-500/10 text-indigo-400 h-fit">2026</span>
+        </div>
+        <div class="card p-5 flex justify-between gap-3">
+          <div>
+            <h3 class="font-bold text-sm">الدبلوم الدولي المتقدم في أساسيات الأمن السيبراني ومدرّب سلامة رقمية</h3>
+            <p class="text-xs text-slate-500 mt-1">مؤلف ومدرّب رئيسي</p>
+          </div>
+          <span class="text-xs px-2.5 py-1 rounded-lg bg-indigo-500/10 text-indigo-400 h-fit">معتمد</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card p-6 space-y-4">
+      <h2 class="text-xl font-bold">المؤلفات الروائية والكتابات الشعرية</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+        <div class="p-4 rounded-xl bg-slate-100 dark:bg-obsidian"><span class="text-xs text-indigo-400">رواية</span><div class="font-bold mt-1">1500 يوم تحت القصف</div></div>
+        <div class="p-4 rounded-xl bg-slate-100 dark:bg-obsidian"><span class="text-xs text-indigo-400">عمل أدبي</span><div class="font-bold mt-1">ماهي اليمن / في رحاب اليمن</div></div>
+        <div class="p-4 rounded-xl bg-slate-100 dark:bg-obsidian"><span class="text-xs text-indigo-400">مؤلَّف فكري</span><div class="font-bold mt-1">تراهات العصر الحالي</div></div>
+        <div class="p-4 rounded-xl bg-slate-100 dark:bg-obsidian"><span class="text-xs text-indigo-400">شعر عربي فصيح</span><div class="font-bold mt-1">الكامل · الوافر · البسيط · المتقارب</div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="no-print border-t border-slate-200 dark:border-white/10 py-6 text-center text-xs text-slate-500">
+    © 2026 العز عبدالسلام السبئي · مأرب، اليمن
+  </footer>
+</body>
+</html>
