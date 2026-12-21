@@ -66,8 +66,12 @@
       <div class="lg:col-span-4 flex flex-col gap-4">
         <div class="card p-6 flex flex-col items-center justify-center text-center flex-1">
           <div class="w-40 h-48 rounded-2xl grad-bg p-[2px] overflow-hidden mb-3 shadow-xl">
-            <img src="profile.jpg" alt="العز عبدالسلام السبئي" class="w-full h-full object-cover object-top rounded-[14px]" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-            <div style="display:none" class="w-full h-full rounded-[14px] bg-slate-900 text-indigo-300 items-center justify-center font-bold text-3xl">ع س</div>
+            <img
+              id="profileImg"
+              src="./profile.jpg?v=3"
+              alt="العز عبدالسلام السبئي"
+              class="w-full h-full object-cover object-top rounded-[14px] block"
+            />
           </div>
           <p class="text-sm font-semibold">مأرب، اليمن</p>
           <p class="text-xs text-slate-500 mt-1" dir="ltr">ipsf.cga@gmail.com</p>
@@ -107,5 +111,25 @@
   <footer class="no-print border-t border-slate-200 dark:border-white/10 py-6 text-center text-xs text-slate-500">
     © 2026 العز عبدالسلام السبئي · مأرب، اليمن
   </footer>
+
+  <script>
+    (function () {
+      const img = document.getElementById('profileImg');
+      const paths = [
+        './profile.jpg?v=3',
+        './assets/profile.jpg?v=3',
+        './profile.JPG?v=3',
+        './profile.jpeg?v=3',
+        './profile.png?v=3'
+      ];
+      let i = 0;
+      img.onerror = function () {
+        i++;
+        if (i < paths.length) {
+          img.src = paths[i];
+        }
+      };
+    })();
+  </script>
 </body>
 </html>
