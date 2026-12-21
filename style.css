@@ -1,0 +1,36 @@
+:root {
+  --accent: #6366f1;
+  --accent-2: #06b6d4;
+}
+html { scroll-behavior: smooth; }
+body { font-family: 'IBM Plex Sans Arabic', 'Inter', Tahoma, Arial, sans-serif; }
+.grad-text {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.grad-bg {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+}
+.card {
+  border-radius: 1.25rem;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(255, 255, 255, 0.9);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.dark .card {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: #111319;
+}
+.card:hover { border-color: rgba(99, 102, 241, 0.45); }
+.nav-link.active {
+  background: rgba(99, 102, 241, 0.14);
+  color: #6366f1;
+  font-weight: 600;
+}
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff !important; color: #0f172a !important; }
+  .card { background: #fff !important; border: 1px solid #cbd5e1 !important; }
+}
