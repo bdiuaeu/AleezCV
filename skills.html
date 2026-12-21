@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المهارات والتقنيات | العز عبدالسلام السبئي</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { obsidian: '#09090B' } } } };</script>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-obsidian dark:text-slate-100 min-h-screen flex flex-col">
+
+  <header class="no-print sticky top-0 z-40 border-b border-slate-200 dark:border-white/10 bg-white/85 dark:bg-obsidian/85 backdrop-blur-lg">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+      <a href="index.html" class="flex items-center gap-2 font-bold text-sm sm:text-base">
+        <span class="w-9 h-9 rounded-xl grad-bg text-white flex items-center justify-center text-xs">ع س</span>
+        <span>العز عبدالسلام السبئي</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-1 text-sm">
+        <a href="index.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">الرئيسية</a>
+        <a href="experience.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">المناصب والخبرات</a>
+        <a href="projects.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">المشاريع</a>
+        <a href="skills.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">المهارات</a>
+        <a href="education.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">التعليم والشهادات</a>
+        <a href="contact.html" class="nav-link px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">تواصل</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="themeBtn" class="px-2.5 h-9 rounded-lg border border-slate-200 dark:border-white/15 text-xs">☀/🌙</button>
+        <button id="menuBtn" class="lg:hidden px-3 h-9 rounded-lg border border-slate-200 dark:border-white/15 text-xs">القائمة</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 dark:border-white/10 px-4 py-3 space-y-1 text-sm bg-white dark:bg-obsidian">
+      <a href="index.html" class="nav-link block px-3 py-2 rounded-lg">الرئيسية</a>
+      <a href="experience.html" class="nav-link block px-3 py-2 rounded-lg">المناصب والخبرات</a>
+      <a href="projects.html" class="nav-link block px-3 py-2 rounded-lg">المشاريع</a>
+      <a href="skills.html" class="nav-link block px-3 py-2 rounded-lg">المهارات</a>
+      <a href="education.html" class="nav-link block px-3 py-2 rounded-lg">التعليم والشهادات</a>
+      <a href="contact.html" class="nav-link block px-3 py-2 rounded-lg">تواصل</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-10 space-y-8 flex-1 w-full">
+    <div>
+      <span class="text-xs font-semibold text-indigo-500">القدرات التقنية والقيادية</span>
+      <h1 class="text-3xl font-bold mt-1">المهارات والتقنيات</h1>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <section class="card p-6 space-y-3">
+        <h2 class="text-lg font-bold grad-text">تطوير الويب والهندسة البرمجية</h2>
+        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+          <li>✓ React &amp; TypeScript</li>
+          <li>✓ HTML5 / CSS3 / Tailwind CSS / JavaScript</li>
+          <li>✓ Node.js، Firebase (Firestore, Auth, Storage)، Supabase</li>
+          <li>✓ GitHub Pages، Netlify، Termux، WebCode</li>
+          <li>✓ تحسين المواقع للعمل بسرعة على الشبكات الضعيفة</li>
+        </ul>
+      </section>
+
+      <section class="card p-6 space-y-3">
+        <h2 class="text-lg font-bold grad-text">الأمن السيبراني والدفاع الرقمي</h2>
+        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+          <li>✓ أساسيات أمن الشبكات وحماية البيانات الشخصية</li>
+          <li>✓ معمارية التحقق من الهوية وتوثيق الشهادات الرقمية</li>
+          <li>✓ الدفاع الرقمي والتوعية بالتهديدات والهندسة الاجتماعية</li>
+          <li>✓ تأليف وتقديم سلاسل توعوية وتدريبية في السلامة الرقمية</li>
+        </ul>
+      </section>
+
+      <section class="card p-6 space-y-3">
+        <h2 class="text-lg font-bold grad-text">التدريب والقيادة والحوكمة</h2>
+        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+          <li>✓ مدرب في التنمية البشرية والتنمية المستدامة</li>
+          <li>✓ الحوكمة المؤسسية وإدارة الشبكات واللجان الدولية</li>
+          <li>✓ الخطابة وإدارة الفعاليات والتقديم الإذاعي</li>
+          <li>✓ حل النزاعات وإدارة المشاريع والمبادرات</li>
+        </ul>
+      </section>
+
+      <section class="card p-6 space-y-3">
+        <h2 class="text-lg font-bold grad-text">التصميم والهوية البصرية</h2>
+        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+          <li>✓ بناء الهويات المؤسسية وتصميم الشعارات</li>
+          <li>✓ تصميم الشهادات وبطاقات العضوية الرسمية</li>
+          <li>✓ PixelLab، Canva، والمصمم العربي</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="no-print border-t border-slate-200 dark:border-white/10 py-6 text-center text-xs text-slate-500">
+    © 2026 العز عبدالسلام السبئي · مأرب، اليمن
+  </footer>
+</body>
+</html>
